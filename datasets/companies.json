@@ -62,6 +62,7 @@
   "schema": {
     "columns": [
       {"name":"company","type":"string"},
+      {"name":"last_stock","type":"double"},
       {"name":"symbol","type":"string"}
     ],
     "userModified": false
